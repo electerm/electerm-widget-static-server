@@ -1,6 +1,6 @@
 # Static File Server — an electerm widget
 
-English | [中文](README_CN.md)
+English | [中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Share a local folder over HTTP. `type: "instance"`: starting it yields a stoppable instance, the panel shows its URL, and access logs land in the instance log.
 
