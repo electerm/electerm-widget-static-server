@@ -1,6 +1,6 @@
 # Static File Server — electerm 自定义 widget
 
-[English](README.md) | 中文 · [Electerm 文档](https://docs.electerm.org)
+[English](README.md) | 中文
 
 把本地一个目录用 HTTP 分享出去。`type: "instance"`：启动后是一个可停止的实例，面板里能看到地址、也能读访问日志。
 
